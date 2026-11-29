@@ -5,7 +5,7 @@
 </div>
 
 ### About me
-I work on both the frontend and the backend, and most of what I build is a tool for building the next thing. I'm new to GitHub, so my first projects are still in progress.
+i make QoL apps/scripts, used to be a Valorant, Minecraft cheat dev and now an unemployed league addict
 
 ### Tech stack
 <p align="left">
