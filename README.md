@@ -1,66 +1,46 @@
-<div align="center">
+<img src="./assets/envy.png" width="100%" alt="Hey, I'm Envy. Full-stack developer." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=C1121F&center=true&vCenter=true&width=600&lines=Hey%2C+I%27m+Envy;Full-stack+developer;I+make+things+to+make+things" alt="Hey, I'm Envy. Full-stack developer. I make things to make things." />
+I build desktop apps for the little things that bug me. If I'm not coding, I'm probably in champ select.
 
-<br />
+## <img src="./assets/litecord.svg" width="24" alt="" /> LiteCord
 
-i make QoL apps/scripts, used to be a Valorant, Minecraft cheat dev and now an unemployed league addict
+My unofficial Discord client for **Windows, macOS and Linux**. I built it in Rust with egui. You can move the server list, make the window transparent or turn on voice isolation for calls.
 
-</div>
-
-### Main project
-
-<div align="center">
-
-<a href="https://github.com/heyEnvy/LiteCord">
-  <img src="https://raw.githubusercontent.com/heyEnvy/LiteCord/main/docs/screenshots/chat.png" alt="LiteCord, a lightweight native Discord client" width="780" />
+<a href="https://heyenvy.github.io/LiteCord/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/litecord-title.webp" />
+    <img src="./assets/litecord.webp" width="100%" alt="LiteCord in 30 seconds. The ad shows transparent chat, built-in mods, music controls and the layout editor." />
+  </picture>
 </a>
 
-<h3><a href="https://github.com/heyEnvy/LiteCord">LiteCord</a></h3>
-
-A lightweight, native Discord client for Windows, Linux and macOS, written in Rust. No Electron and no browser engine: about 36 MB of memory and 0% CPU when idle in the tray. It has themes, a layout editor, a Transparent look, voice with noise suppression and echo cancellation, and 30 built-in plugins.
-
-<a href="https://github.com/heyEnvy/LiteCord/releases/latest">Download</a> &nbsp;·&nbsp; <a href="https://github.com/heyEnvy/LiteCord">Source</a>
-
-<a href="https://github.com/heyEnvy/LiteCord/releases/latest"><img src="https://img.shields.io/github/v/release/heyEnvy/LiteCord?style=flat-square" alt="Latest release" /></a>
-<img src="https://img.shields.io/badge/Rust-egui-C1121F?style=flat-square" alt="Rust and egui" />
-
-</div>
-
----
-
-### Side projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/heyEnvy/DesktopPlus"><b>Desktop+</b></a><br />
-      A better desktop for Windows 11: a new taskbar, a dock, desktop widgets, live wallpaper and glass themes.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/heyEnvy/CleanLink"><b>CleanLink</b></a><br />
-      Copy a link, get a clean link. Strips tracking junk from URLs on your clipboard.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/heyEnvy/unLocked"><b>unLocked</b></a><br />
-      Tray app that shows which program is locking a file, folder or drive, and lets you release it.
-    </td>
-    <td valign="top">
-      <a href="https://github.com/heyEnvy/SnapSet"><b>SnapSet</b></a><br />
-      Tray window tiler: pick a layout, click a slot, choose a window. Save and restore setups.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" colspan="2">
-      <a href="https://github.com/heyEnvy/1v9.lol"><b>1v9.lol</b></a><br />
-      League companion: Master+ runes, spells and builds in champ select, enemy cooldowns in game.
-    </td>
-  </tr>
-</table>
-
-### Tech stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,html,css,js,ts,react,nodejs,python,postgres,git,vscode&perline=11" alt="Rust, HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, PostgreSQL, Git, VS Code" />
+<p align="center">
+  <strong><a href="https://heyenvy.github.io/LiteCord/#download">Download</a></strong> &nbsp; · &nbsp;
+  <a href="https://heyenvy.github.io/LiteCord/ad/litecord-ad.mp4">Watch with sound</a> &nbsp; · &nbsp;
+  <a href="https://github.com/heyEnvy/LiteCord">Source</a>
 </p>
+
+## More projects
+
+### [![Desktop+](./assets/desktop-plus.png)](https://github.com/heyEnvy/DesktopPlus)
+
+Give Windows 11 a floating dock and a custom taskbar. Add glass widgets for music, weather and system stats over a live wallpaper. [Download&nbsp;Desktop+](https://github.com/heyEnvy/DesktopPlus/releases/latest)
+
+### [![SnapSet](./assets/snapset.png)](https://github.com/heyEnvy/SnapSet)
+
+Press <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>Z</kbd> to tile your windows. Save a layout and SnapSet can reopen your apps and put them back in place. [Download&nbsp;SnapSet](https://github.com/heyEnvy/SnapSet/releases/latest)
+
+### [![CleanLink](./assets/cleanlink.png)](https://github.com/heyEnvy/CleanLink)
+
+CleanLink strips tracking tags from links you copy on Windows. On YouTube, it keeps the timestamp. [Download&nbsp;CleanLink](https://github.com/heyEnvy/CleanLink/releases/latest)
+
+### [![unLocked](./assets/unlocked.png)](https://github.com/heyEnvy/unLocked)
+
+When Windows says a file is in use, find the app holding it open and release the file, folder or drive. [Download&nbsp;unLocked](https://github.com/heyEnvy/unLocked/releases/latest)
+
+### [![1v9.lol](./assets/league.png)](https://github.com/heyEnvy/1v9.lol)
+
+Import Master+ runes, spells and builds during League of Legends champ select. Keep the optional cooldown timers off outside custom games. [Download&nbsp;1v9.lol](https://github.com/heyEnvy/1v9.lol/releases/latest)
+
+## My toolkit
+
+`Rust` `TypeScript` `JavaScript` `React` `Node.js` `Python` `PostgreSQL` `HTML` `CSS` `Git` `VS Code`
